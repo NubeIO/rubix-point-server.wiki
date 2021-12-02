@@ -2,6 +2,7 @@
 
 - `sudo apt-get install mosquitto -y`
 - `mosquitto -v`
+- Ref. https://mosquitto.org/blog/2013/01/mosquitto-debian-repository/
 
 ### Issue
 - **On version:** `v1.5.7`
@@ -30,3 +31,6 @@
   allow_anonymous true
   ```
 - `sudo systemctl restart mosquitto`
+
+
+Ref. more for Debian uninstallation issue: https://serverfault.com/questions/937888/problematic-apt-get-update-due-to-missing-gpg-keys
